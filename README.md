@@ -1,0 +1,28 @@
+# SigmaOS-krita
+
+SigmaOS Krita graphics editor integration component.
+
+## Features
+
+- Krita configuration management
+- Brush and preset path management
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## License
+
+GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **Graphics** repositories:
+
+- [SigmaOS-gimp](../SigmaOS-gimp/README.md) — GIMP integration
+- [SigmaOS-inkscape](../SigmaOS-inkscape/README.md) — Inkscape integration

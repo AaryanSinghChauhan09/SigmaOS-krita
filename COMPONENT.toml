@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-krita"
+kind = "component"
+version = "0.1.0"
+description = "Krita graphics editor integration for SigmaOS"
