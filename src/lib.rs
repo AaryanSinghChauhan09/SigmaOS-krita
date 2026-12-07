@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Krita configuration
 #[derive(Debug, Clone)]
 pub struct KritaConfig {
@@ -19,8 +25,8 @@ impl Default for KritaConfig {
     fn default() -> Self {
         Self {
             resource_path: PathBuf::from("/usr/share/krita"),
-            brush_path: PathBuf::from("~/.local/share/krita/brushes"),
-            preset_path: PathBuf::from("~/.local/share/krita/presets"),
+            brush_path: home_dir().join(".local/share/krita/brushes"),
+            preset_path: home_dir().join(".local/share/krita/presets"),
         }
     }
 }
