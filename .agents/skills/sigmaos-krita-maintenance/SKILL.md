@@ -1,6 +1,6 @@
 ---
 name: sigmaos-krita-maintenance
-description: Maintain SigmaOS-krita (component): Krita graphics editor integration for SigmaOS
+description: "Maintain SigmaOS-krita (component): Krita graphics editor integration for SigmaOS"
 ---
 
 # SigmaOS-krita Maintenance & Parity Skill
