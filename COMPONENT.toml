@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "Krita graphics editor integration for SigmaOS"
 
+[contract]
+provides = ["sigmaos-krita"]
+depends_on = []
+
 [maturity]
 status = "implemented"

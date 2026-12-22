@@ -6,7 +6,7 @@ Krita graphics editor integration for SigmaOS
 
 SigmaOS-krita is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-krita`
 
 **Depends on:** (none)
 
