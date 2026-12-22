@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Graphics** repositories:
 
-- [SigmaOS-gimp](https://github.com/AaryanSinghChauhan09/SigmaOS-artwork) — GIMP integration
+- [SigmaOS-artwork](https://github.com/AaryanSinghChauhan09/SigmaOS-artwork) — GIMP integration
 - [SigmaOS-inkscape](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape) — Inkscape integration
