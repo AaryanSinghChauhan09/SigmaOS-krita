@@ -1,28 +1,34 @@
 # SigmaOS-krita
 
-SigmaOS Krita graphics editor integration component.
+> Krita graphics editor integration for SigmaOS
 
-## Features
+Integration layer for Krita: resource discovery (brushes, gradients,
+templates), launch/status helpers, and version reporting.
 
-- Krita configuration management
-- Brush and preset path management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-krita`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-krita <launch|status|version|resources>
+sigmaos-krita --help
+```
 
 ## See Also
 
-Related SigmaOS **Graphics** repositories:
-
-- [SigmaOS-artwork](https://github.com/AaryanSinghChauhan09/SigmaOS-artwork) — GIMP integration
-- [SigmaOS-inkscape](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape) — Inkscape integration
+- [SigmaOS-gimp](https://github.com/AaryanSinghChauhan09/SigmaOS-gimp)
+- [SigmaOS-creative](https://github.com/AaryanSinghChauhan09/SigmaOS-creative)
