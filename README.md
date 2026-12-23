@@ -30,5 +30,5 @@ sigmaos-krita --help
 
 ## See Also
 
-- [SigmaOS-gimp](https://github.com/AaryanSinghChauhan09/SigmaOS-gimp)
-- [SigmaOS-creative](https://github.com/AaryanSinghChauhan09/SigmaOS-creative)
+- [SigmaOS-inkscape](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape)
+- [SigmaOS-creative-tools-complete](https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools-complete)
